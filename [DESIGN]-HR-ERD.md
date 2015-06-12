@@ -1,3 +1,3 @@
 # [DESIGN] HR ERD
 
-![HR ERD](https://raw.githubusercontent.com/ThunderID/HR_SYSTEM/4df15836a8510f8b429f0d2abe895502a314c9f0/app/Archive/%5BDESIGN%5D%20ERD.png)
+![[DESIGN] Revise ERD](https://github.com/ThunderID/HR_SYSTEM/blob/20bce27fd9eefc22cb08ae8823e82821a394016d/app/Archive/DATABASE%20%26%20DAL/%5BDESIGN%5D%20ERD.png)
