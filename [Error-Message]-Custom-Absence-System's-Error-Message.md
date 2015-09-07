@@ -17,4 +17,5 @@ Code Lists (V3)
 * 402 => Key / Secret / Application not listed
 * 403 => Forbidden Area (no authority)
 * 404 => User Not Found
+* 405 => Branch Doesn't Exist
 
