@@ -8,6 +8,7 @@ Code Lists (V3)
 * 102 => There is no API key or API secret or APP id
 * 103 => There is no log attribute
 * 104 => There is no latest update
+* 105 => There is no station name
 
 * 200 => Success (working)
 * 201 => Key / Secret listed
