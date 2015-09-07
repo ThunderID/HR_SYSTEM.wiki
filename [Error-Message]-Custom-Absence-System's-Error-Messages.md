@@ -7,6 +7,7 @@ Code Lists (V3)
 * 101 => There is no application attribute
 * 102 => There is no API key or API secret or APP id
 * 103 => There is no log attribute
+* 104 => There is no latest update
 
 * 200 => Success (working)
 * 201 => Key / Secret listed
