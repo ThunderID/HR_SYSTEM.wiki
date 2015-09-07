@@ -9,6 +9,7 @@ Code Lists (V3)
 * 103 => There is no log attribute
 * 104 => There is no latest update
 * 105 => There is no station name
+* 106 => There is no user name / password
 
 * 200 => Success (working)
 * 201 => Key / Secret listed
